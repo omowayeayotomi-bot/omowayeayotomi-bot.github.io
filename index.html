@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CS Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#6366f1',
+                        },
+                        secondary: {
+                            500: '#10b981',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-in': 'fadeIn 1s ease-in',
+                        'slide-up': 'slideUp 0.8s ease-out'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-secondary-500/10 opacity-30"></div>
+            <div class="container mx-auto px-6 z-10 text-center animate-fade-in">
+                <div class="max-w-3xl mx-auto">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-slide-up">
+                        Hello, I'm <span class="text-primary-500">Ayotomi</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl font-medium text-gray-600 mb-8 animate-slide-up" style="animation-delay: 0.2s;">
+                        Software Engineering Student & Tech Enthusiast
+                    </h2>
+                    <div class="flex justify-center gap-4 animate-slide-up" style="animation-delay: 0.4s;">
+                        <a href="#projects" class="px-6 py-3 bg-primary-500 text-white rounded-full hover:bg-primary-600 transition-all shadow-lg hover:shadow-primary-500/30">
+                            View My Work
+                        </a>
+                        <a href="#contact" class="px-6 py-3 border-2 border-primary-500 text-primary-500 rounded-full hover:bg-primary-500/10 transition-all">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-20 animate-float">
+                    <i data-feather="chevron-down" class="w-12 h-12 text-gray-400"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <div class="relative">
+                            <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-xl mx-auto">
+                                <img src="http://static.photos/technology/640x360/42" alt="Profile" class="w-full h-full object-cover">
+                            </div>
+                            <div class="absolute -bottom-6 -right-6 bg-secondary-500 text-white p-4 rounded-xl shadow-lg">
+                                <i data-feather="code" class="w-8 h-8"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold mb-6 text-gray-800">About Me</h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            I'm a passionate Software Engineering student specializing in full-stack development and Prompt Engineering. 
+                            With 3 years of coding experience, I love turning complex problems into elegant solutions.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-8">
+                            <div class="flex items-center">
+                                <i data-feather="check-circle" class="w-5 h-5 text-secondary-500 mr-2"></i>
+                                <span>Full-Stack Dev</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="check-circle" class="w-5 h-5 text-secondary-500 mr-2"></i>
+                                <span>Machine Learning</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="check-circle" class="w-5 h-5 text-secondary-500 mr-2"></i>
+                                <span>UI/UX Design</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="check-circle" class="w-5 h-5 text-secondary-500 mr-2"></i>
+                                <span>Cloud Computing</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-3 py-1 bg-primary-500/10 text-primary-500 rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-primary-500/10 text-primary-500 rounded-full">Python</span>
+                            <span class="px-3 py-1 bg-primary-500/10 text-primary-500 rounded-full">React</span>
+                            <span class="px-3 py-1 bg-primary-500/10 text-primary-500 rounded-full">Node.js</span>
+                            <span class="px-3 py-1 bg-primary-500/10 text-primary-500 rounded-full">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-800">My Projects</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                        Here are some of my recent projects that showcase my skills and creativity.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 overflow-hidden">
+                            <img src="http://static.photos/technology/640x360/1" alt="Project 1" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">AI Chatbot</h3>
+                                <span class="px-2 py-1 bg-secondary-500/10 text-secondary-500 text-xs rounded-full">ML</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">
+                                A conversational AI chatbot built with TensorFlow and Node.js that understands context.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <i data-feather="github" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                    <i data-feather="external-link" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 overflow-hidden">
+                            <img src="http://static.photos/technology/640x360/2" alt="Project 2" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">E-commerce Platform</h3>
+                                <span class="px-2 py-1 bg-primary-500/10 text-primary-500 text-xs rounded-full">Full-Stack</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">
+                                A complete e-commerce solution with React frontend and Node.js backend with Stripe integration.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <i data-feather="github" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                    <i data-feather="external-link" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="h-48 overflow-hidden">
+                            <img src="http://static.photos/technology/640x360/3" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Health Tracker App</h3>
+                                <span class="px-2 py-1 bg-secondary-500/10 text-secondary-500 text-xs rounded-full">Mobile</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">
+                                A Flutter mobile app that tracks fitness metrics and provides personalized health insights.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <div class="flex space-x-2">
+                                    <i data-feather="github" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                    <i data-feather="external-link" class="w-5 h-5 text-gray-400 hover:text-gray-800"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                        <i data-feather="arrow-down" class="w-5 h-5 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-800">Get In Touch</h2>
+                    <p class="text-lg text-gray-600">
+                        Have a project in mind or want to collaborate? Feel free to reach out @ omowayeayotomi@gmail.com!
+                    </p>
+                </div>
+                <div class="max-w-2xl mx-auto">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
